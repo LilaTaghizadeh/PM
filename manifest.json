@@ -1,0 +1,31 @@
+{
+  "name": "Odoo Project Management Assistant",
+  "short_name": "Odoo PM",
+  "description": "Chat assistant for Odoo project management",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f5f5",
+  "theme_color": "#0A66C2",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "Stars_icon192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "Stars_icon512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "Stars_icon180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
